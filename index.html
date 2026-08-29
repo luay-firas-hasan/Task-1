@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Zakaria - Frontend Developer Portfolio" />
+    <title>Zakaria | Frontend Developer</title>
+
+    <!-- Google Fonts: Poppins & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- External Stylesheet -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- ==================== S1, S8: Navbar ==================== -->
+    <nav class="navbar">
+      <div class="container nav-container">
+        <a href="#" class="logo">ZAKARIA<span>.DEV</span></a>
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="#contact" class="btn btn-outline">Let's Talk</a>
+      </div>
+    </nav>
+
+    <!-- ==================== S2: Hero Section ==================== -->
+    <header id="home" class="hero">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <span class="badge">Available for Work</span>
+          <h1>Hi, I'm <span class="gradient-text">Zakaria</span></h1>
+          <h2>A Frontend Developer</h2>
+          <p>
+            I craft responsive, high-performance web applications with a focus
+            on clean code and exceptional user experiences. Transforming ideas
+            into robust digital realities.
+          </p>
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">View My Projects</a>
+            <a href="#contact" class="btn btn-secondary">Contact Me</a>
+          </div>
+        </div>
+        <div class="hero-image">
+          <!-- صورة نائبة تناسب بيئة المطورين -->
+          <img
+            src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=600&q=80"
+            alt="Code on a screen"
+          />
+        </div>
+      </div>
+      <div class="scroll-down">
+        <p>Scroll Down</p>
+        <div class="arrow">↓</div>
+      </div>
+    </header>
+
+    <!-- ==================== S3: About Section ==================== -->
+    <section id="about" class="about">
+      <div class="container about-container">
+        <div class="about-image">
+          <img src="./imgs/image2.jpg" alt="Zakaria working at desk" />
+        </div>
+        <div class="about-text">
+          <span class="section-subtitle">About Me</span>
+          <h2 class="section-title">Building experiences, not just websites</h2>
+          <p>
+            I am a passionate frontend developer dedicated to creating
+            intuitive, dynamic, and highly performant user interfaces. My
+            approach blends rigorous engineering principles with a keen eye for
+            design aesthetics.
+          </p>
+          <p>
+            Whether it's architecting a complex single-page application or
+            crafting a pixel-perfect landing page, I focus on delivering
+            scalable code and seamless user journeys.
+          </p>
+          <div class="stats">
+            <div class="stat-item">
+              <h3>5+</h3>
+              <p>Years Exp</p>
+            </div>
+            <div class="stat-item">
+              <h3>20+</h3>
+              <p>Projects</p>
+            </div>
+            <div class="stat-item">
+              <h3>10+</h3>
+              <p>Technologies</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== S4: Skills Section ==================== -->
+    <section id="skills" class="skills bg-light">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Expertise</span>
+          <h2 class="section-title">My Technical Toolkit</h2>
+        </div>
+        <div class="skills-grid">
+          <div class="skill-card">HTML5</div>
+          <div class="skill-card">CSS3</div>
+          <div class="skill-card">JavaScript</div>
+          <div class="skill-card">React</div>
+          <div class="skill-card">Next.js</div>
+          <div class="skill-card">TypeScript</div>
+          <div class="skill-card">Git</div>
+          <div class="skill-card">GitHub</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== S5: Projects Section ==================== -->
+    <section id="projects" class="projects">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-subtitle">Portfolio</span>
+          <h2 class="section-title">Featured Projects</h2>
+        </div>
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card">
+            <div class="project-img">
+              <img src="./imgs/image3.jpg" alt="E-Commerce Platform" />
+            </div>
+            <div class="project-content">
+              <h3>E-Commerce Platform</h3>
+              <p>
+                A full-stack e-commerce solution featuring secure checkout,
+                real-time inventory, and an intuitive admin dashboard.
+              </p>
+              <div class="project-tags">
+                <span>Next.js</span><span>Tailwind</span><span>Stripe</span>
+              </div>
+            </div>
+          </article>
+          <!-- Project 2 -->
+          <article class="project-card">
+            <div class="project-img">
+              <img src="./imgs/image2.jpg" alt="Food Delivery App" />
+            </div>
+            <div class="project-content">
+              <h3>Food Delivery App</h3>
+              <p>
+                Responsive web app for a local restaurant chain with live order
+                tracking and user profiles.
+              </p>
+              <div class="project-tags">
+                <span>React</span><span>Firebase</span>
+              </div>
+            </div>
+          </article>
+          <!-- Project 3 -->
+          <article class="project-card">
+            <div class="project-img">
+              <img src="./imgs/image1.jpg" alt="Analytics Dashboard" />
+            </div>
+            <div class="project-content">
+              <h3>Analytics Dashboard</h3>
+              <p>
+                A comprehensive data visualization dashboard handling large
+                datasets with interactive charts.
+              </p>
+              <div class="project-tags">
+                <span>Vue.js</span><span>D3.js</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== S6: Contact Section ==================== -->
+    <section id="contact" class="contact bg-light">
+      <div class="container contact-container">
+        <div class="contact-info">
+          <h2 class="section-title">Let's Build Something Great Together</h2>
+          <p>
+            I'm currently available for freelance work and open to full-time
+            opportunities. If you have a project that needs some creative
+            engineering, I'd love to hear about it.
+          </p>
+          <div class="contact-details">
+            <p>📧 hello@zakaria.dev</p>
+            <p>🌍 Remote / Worldwide</p>
+          </div>
+        </div>
+        <div class="contact-form">
+          <form action="#" method="POST">
+            <div class="form-group">
+              <label for="name">Name</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="John Doe"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="john@example.com"
+                required
+              />
+            </div>
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea
+                id="message"
+                name="message"
+                rows="5"
+                placeholder="Tell me about your project..."
+                required
+              ></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary">Send Message</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== S7: Footer ==================== -->
+    <footer class="footer">
+      <div class="container footer-container">
+        <div class="footer-logo">ZAKARIA<span>.DEV</span></div>
+        <div class="footer-links">
+          <a href="#">GitHub</a>
+          <a href="#">LinkedIn</a>
+          <a href="#">Twitter</a>
+        </div>
+        <p class="copyright">&copy; 2024 ZAKARIA.DEV. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>
